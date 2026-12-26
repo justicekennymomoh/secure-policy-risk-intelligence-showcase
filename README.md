@@ -27,7 +27,7 @@ A person makes the judgement at every stage.
 
 ## My role
 
-Founder and Product Lead since July 2026. I lead the research, scope, requirements, acceptance tests and development. Much of the code was written with AI coding tools, which I directed and reviewed.
+Creator and Project Lead since July 2026. I lead the research, scope, requirements, acceptance tests and development. Much of the code was written with AI coding tools, which I directed and reviewed.
 
 ## Tested, proposed and not claimed
 
