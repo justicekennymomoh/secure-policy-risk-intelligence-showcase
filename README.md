@@ -1,81 +1,42 @@
-# Secure Policy & Risk Intelligence (SPRI)
+# Secure Policy and Risk Intelligence (SPRI)
 
-Secure Policy & Risk Intelligence is a security focused platform currently under active private development.
+SPRI is an independent prototype for AI decision assurance. It keeps the reasons, conditions and evidence behind an AI approval, so the approval can still be explained after things change.
 
-## Overview
+**Status, December 2026:** independent prototype, tested with synthetic data. A controlled pilot is in preparation. It has no customers yet and has not had an independent review.
 
-Organisations are expected to manage policies, evidence, risks and governance decisions across an increasingly complex regulatory and technology environment. Important information is often distributed across documents, teams and review processes, making it difficult to understand what has been assessed, what evidence supports a conclusion and what still requires attention.
+## The problem
 
-SPRI is being developed to support a more structured and accountable approach. The platform is intended to help organisations organise policy evidence, examine governance controls, identify potential gaps and prepare findings for human review.
+An organisation approves an AI tool. Later the policy changes, the supplier updates the model and the person who signed moves on. Someone then asks why the tool was approved, on which evidence, and whether the approval still holds. The answers are often spread across emails, folders and memory.
 
-SPRI is a decision support platform. It is not intended to replace professional judgement, legal advice, regulatory interpretation or formal assurance.
+## How it works
 
-## What I Am Building
+1. **Register:** name the AI use, its owner and its purpose.
+2. **Review:** a named person records findings and the evidence read.
+3. **Decide:** someone with authority approves, refuses or sets conditions.
+4. **Prove:** the decision is kept with the exact evidence versions it relied on.
+5. **Reassess:** when something changes, a person looks again and a new decision links back to the old one.
 
-The project is focused on the following capabilities at a high level:
+A person makes the judgement at every stage.
 
-* Structured policy and governance assessments
-* Evidence linked findings and review records
-* Organisational workspaces with controlled access
-* Risk and governance dashboards
-* Document lifecycle and retention support
-* Human review and approval of important conclusions
-* Traceable assessment and decision history
-* Future AI assistance with safeguards and human oversight
+## Controls
 
-Specific implementation details, internal security controls and private configuration are intentionally excluded from this public overview.
+- PostgreSQL row level security separates organisations.
+- Each decision points to exact document versions.
+- Completed decisions cannot be edited through the app.
+- The record shows whether the decision maker confirmed it personally.
 
-## Why It Matters
+## My role
 
-Governance assessments should not depend only on unsupported declarations. SPRI is being designed around evidence, traceability and human accountability so that users can understand how a finding was reached and what remains unresolved.
+Founder and Product Lead since July 2026. I lead the research, scope, requirements, acceptance tests and development. Much of the code was written with AI coding tools, which I directed and reviewed.
 
-The project explores how secure software design, policy analysis and responsible artificial intelligence can work together in an organisational setting.
+## Tested, proposed and not claimed
 
-## My Role
+- **Tested in the prototype:** the five stages, separate organisations, evidence versions, personal confirmation, linked decisions, and recovery of data and files.
+- **Proposed:** secure hosting for outside users, safe handling of customer evidence and a controlled pilot.
+- **Not claimed:** paying customers, legal compliance decisions or cryptographic proof.
 
-I am designing and developing SPRI as a practical security and governance project. My work includes defining the product direction, translating governance requirements into usable workflows, developing the application, testing security boundaries, documenting decisions and managing the project through structured milestones.
+[Case study](https://justicekennymomoh.github.io/work/spri.html)
 
-The public description is limited to work supported by the project history and completed development records.
+## Source code
 
-## Technical Focus
-
-The private application work currently involves:
-
-* TypeScript and modern web application development
-* Secure authentication and authorisation
-* PostgreSQL data management
-* Organisational data separation
-* Secure application design
-* Automated and manual testing
-* Policy and risk intelligence workflows
-* Human centred AI governance
-
-This section describes technology categories only. It does not disclose internal architecture, database rules, private endpoints, credentials or security sensitive implementation details.
-
-## Current Status
-
-**Active private development: Milestone 3**
-
-Development is continuing through controlled milestones. Public claims will be updated only when the corresponding work can be supported by project evidence.
-
-## Source Code
-
-The production and development source repository is private while the project remains under active development.
-
-This public repository is a project showcase. It is not a source code mirror and does not provide access to the application implementation.
-
-## Portfolio Notice
-
-This repository contains only sanitised project documentation. It does not contain production source code, private configuration, credentials, customer information, internal system prompts, proprietary logic or security sensitive implementation details.
-
-Screenshots will be added only after they have been reviewed and sanitised for public use.
-
-## Development Principles
-
-SPRI is being developed around four principles:
-
-1. Evidence before conclusions
-2. Human review before consequential decisions
-3. Privacy and security throughout development
-4. Honest documentation of completed and planned work
-
+The application source is private. This repository is an overview only. It contains no source code, credentials, private configuration or customer information.
